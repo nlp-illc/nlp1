@@ -46,7 +46,7 @@ menu:
 * Week 7: Looking Inside and Looking Ahead
     * HC7a: [Interpretability](./slides/HC7a-Interpretability.pdf)
     * HC7b: guest lecture by [Paul Verhagen](https://www.pauljverhagen.com) and conclusion
-        * Guest lecture: The Techtonic Shift, how technological acceleration and geopolitics are reshaping the world.
+        * Guest lecture: [The Techtonic Shift, how technological acceleration and geopolitics are reshaping the world](./slides/HC7b-Techtonic-Shift.pdf).
         * Paul Verhagen is an author, political analyst and lecturer specialising in the intersection of technology, geopolitics and political power. Dutch-American with Chinese roots, he has lived and worked in Shanghai, Beijing and Hong Kong. With an academic background in theoretical physics, he is a graduate of the MSc Artificial Intelligence programme at the University of Amsterdam. He is the author of [The Techtonic Shift: Power, Tech, and the End of Nations (Das Mag, 2026)](https://dasmag.nl/product/the-techtonic-shift/), which examines how technological competition and the growing power of technology companies are reshaping the international order. He has taught at Amsterdam University College, is a Senior Fellow at The Hague Centre for Strategic Studies (HCSS), and regularly comments on technology and geopolitics in national and international media.
         * [Concluding remarks](./slides/HC7b-Closing.pdf)
 * Week 8: Exam week
