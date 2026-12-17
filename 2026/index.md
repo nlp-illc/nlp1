@@ -6,6 +6,7 @@ permalink: /2026/
 menu:
 - Team
 - Schedule
+- Syllabus
 - Tools
 - Assessment
 - Attendance
@@ -28,7 +29,10 @@ menu:
 * Classes: weeks 1--7 (incl. week 4, as we do not have a midterm exam);
 * Exam: week 8;
 * Schedule with time and rooms: see it on Datanose;
-* Detailed [syllabus](./syllabus);
+
+# Syllabus
+
+Detailed [syllabus](./syllabus).
 
 # Tools
 
